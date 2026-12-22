@@ -3,7 +3,7 @@
 A fast, zero-dependency command-line utility for converting text cases, transforming clipboard text, piping streams, and batch-renaming files.
 
 ## Download (No Python Required)
-Download the standalone executable for your OS from the **[Releases Page](https://github.com/omuabor)**:
+Download the standalone executable for your OS from the **Releases** tab on the right side of this GitHub page:
 - **Windows:** `case-util-windows.exe`
 - **macOS:** `case-util-macos`
 
