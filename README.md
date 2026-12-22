@@ -7,6 +7,22 @@ Download the standalone executable for your OS from the **[Releases Page](https:
 - **Windows:** `case-util-windows.exe`
 - **macOS:** `case-util-macos`
 
+### macOS Quick Setup
+Because this binary is unsigned, macOS blocks downloaded executables on first run. After downloading, open Terminal in your Downloads folder and run:
+```bash
+chmod +x case-util-macos
+xattr -d com.apple.quarantine case-util-macos
+sudo mv case-util-macos /usr/local/bin/case-util
+```
+You can now run `case-util` from any folder.
+
+### Windows Quick Setup
+Download `case-util-windows.exe`, rename it to `case-util.exe`, and run it from PowerShell or Command Prompt (or move it into a folder on your Windows `PATH`):
+```powershell
+.\case-util.exe --snake "Hello World"
+```
+*(If Windows SmartScreen shows a warning on first run, click **More info** -> **Run anyway**.)*
+
 ## Usage Examples
 
 ### Case Conversions
@@ -33,7 +49,7 @@ case-util --kebab --rename "My Final Resume.pdf" "Cover Letter.docx"
 ```
 
 ## License
-Copyright (c) 2026 [Your Name]. All Rights Reserved.  
+Copyright (c) 2026 Evioghene Omuabor. All Rights Reserved.  
 Compiled binaries are free to download and run. Copying, modifying, or redistributing the source code is prohibited without written permission. See [LICENSE](LICENSE) for full terms.
 
 
