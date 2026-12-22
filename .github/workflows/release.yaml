@@ -35,7 +35,7 @@ jobs:
         run: pip install pyinstaller
 
       - name: Build executable
-        run: pyinstaller --onefile --name case-util case_util.py
+        run: pyinstaller --onefile --name case-util case-util.py
 
       - name: Rename artifact
         shell: bash
